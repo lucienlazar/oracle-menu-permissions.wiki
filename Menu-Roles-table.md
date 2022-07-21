@@ -1,8 +1,8 @@
 The menu roles table stores the permissions on menu items for each role.
 
 Its columns are:
-* menu item id - foreign key to menu item id in the menu items table
-* role id - foreign key to role id in the roles table
+* menu item id - foreign key to menu item id in the [menu items table](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Menu-Items-table)
+* role id - foreign key to role id in the [roles table](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Roles-table)
 
 The primary key is a combination of menu item id and role id.
 
