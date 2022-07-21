@@ -1,9 +1,9 @@
-The users management has three procedures: 
-* add role that adds a role in the [roles table](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Roles-table)
-* add user that adds a user in the [users table](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Users-table)
+The users management package has three procedures: 
+* add role that adds a role in the [roles table](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Users-and-Roles-tables#roles-table)
+* add user that adds a user in the [users table](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Users-and-Roles-tables#users-table)
 * set user role that sets a role to a user
 
-## Procedure add role 
+# Procedure add role 
 
 Parameters:
 
@@ -17,7 +17,7 @@ Call example:
 
 ![add role](https://user-images.githubusercontent.com/11984161/180248276-872db916-3623-406e-a4f5-c97596413a78.jpg)
 
-## Procedure add user 
+# Procedure add user 
 
 Parameters:
 
@@ -33,7 +33,7 @@ Call example:
 
 ![add user](https://user-images.githubusercontent.com/11984161/180248304-fc9bb298-c7ee-4861-9721-1781ddce24a0.jpg)
 
-## Procedure set user role
+# Procedure set user role
 
 Parameters:
 
