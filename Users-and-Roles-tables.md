@@ -1,3 +1,8 @@
+This section has three tables: 
+* [users table](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Users-and-Roles-tables#users-table) that stores the users in the application
+* [roles table](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Users-and-Roles-tables#roles-table) that stores the roles in the application
+* [users roles table](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Users-and-Roles-tables#users-roles-table) that stores the roles for each user
+
 # Users table
 
 The users table stores the users in the application.
