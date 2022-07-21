@@ -1,3 +1,8 @@
+This section has three tables: 
+* [menu items table](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Menu-and-Permissions-tables#menu-items-table) that stores the menu in the application
+* [menu roles table](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Menu-and-Permissions-tables#menu-roles-table) that stores the permissions on menu items for each role
+* [menu users table](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Menu-and-Permissions-tables#menu-users-table) that stores the special permissions on menu items for each user
+
 # Menu Items table
 
 The menu items table stores the menu items in the application.
