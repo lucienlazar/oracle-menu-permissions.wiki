@@ -1,6 +1,6 @@
 # Flow
 
-In the pages below you can se details about the flows supported by the framework.
+In the pages below you can se details about the flows supported by the framework:
 
 * [Permission on leaf given per role](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Flow#permission-on-leaf-given-per-role)
 * [Permission on root given per role](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Flow#permission-on-root-given-per-role)
@@ -9,7 +9,7 @@ In the pages below you can se details about the flows supported by the framework
 
 # Calls
 
-In the pages below you can se details about the procedure calls for add roles, add users, set roles, add menu items, set mermissions and get permissions.
+In the pages below you can se details about the procedure calls:
 
 * [Add roles](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Calls#add-roles)
 * [Add users](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Calls#add-users)
