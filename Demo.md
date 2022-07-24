@@ -1,4 +1,9 @@
+# Flow
 
+* [Permission on leaf given per role](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Flow#permission-on-leaf-given-per-role)
+* [Permission on root given per role](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Flow#permission-on-root-given-per-role)
+* [Permissions on more roots given per more roles](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Flow#permissions-on-more-roots-given-per-more-roles)
+* [Permissions on root and leaf given per role and user](https://github.com/lucienlazar/oracle-menu-permissions/wiki/Flow#permissions-on-root-and-leaf-given-per-role-and-user)
 
 # Calls
 
