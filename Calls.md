@@ -12,7 +12,7 @@
 
 # Set roles
 
-![set roles](https://user-images.githubusercontent.com/11984161/180646406-f89ebab3-1560-4ea2-b26d-88a5fa300cb2.jpg)
+![set roles](https://user-images.githubusercontent.com/11984161/180646576-c94fde7b-f7f7-4b51-add3-d32ce2d0b879.jpg)
 
 ![users roles data](https://user-images.githubusercontent.com/11984161/180646106-176487e6-ace4-4f61-bdd4-4fa3c5a98bd9.jpg)
 
